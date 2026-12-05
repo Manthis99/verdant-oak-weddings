@@ -1,5 +1,5 @@
 import React from 'react';
-import { Film } from 'lucide-react';
+import { Download, Film } from 'lucide-react';
 
 // Supply the actual YouTube ID after upload; never use a sample video as a fallback.
 const RachelLarryFilm = ({ youtubeVideoId = null }) => {
@@ -63,6 +63,34 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
                             Watch the ceremony on YouTube
                         </a>
                     </p>
+                </section>
+
+                <section aria-labelledby="reel-title" className="mt-16 text-center md:mt-20">
+                    <h2 id="reel-title" className="mb-6 font-drama text-3xl italic text-charcoal md:text-4xl">
+                        Engagement Reel
+                    </h2>
+                    <div className="mx-auto aspect-[9/16] w-full max-w-sm overflow-hidden rounded-[2rem] border border-charcoal/10 bg-charcoal shadow-2xl">
+                        <video
+                            className="h-full w-full object-contain"
+                            controls
+                            playsInline
+                            preload="none"
+                            poster="/assets/rachel-larry/engagement-reel-poster.jpg"
+                            aria-label="Rachel and Larry's engagement reel"
+                        >
+                            <source src="/assets/rachel-larry/engagement-reel.mp4" type="video/mp4" />
+                            <a href="/assets/rachel-larry/engagement-reel.mp4">Download the engagement reel</a>
+                        </video>
+                    </div>
+                    <a
+                        href="/assets/rachel-larry/engagement-reel.mp4"
+                        download="Rachel-and-Larry-Engagement-Reel.mp4"
+                        className="mt-7 inline-flex items-center gap-3 rounded-full bg-moss px-7 py-3.5 font-body text-sm text-cream transition-colors hover:bg-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-moss"
+                    >
+                        <Download className="h-4 w-4" aria-hidden="true" />
+                        Download reel
+                    </a>
+                    <p className="mt-3 font-body text-xs text-moss">MP4 · 720p · 3.3 MB</p>
                 </section>
 
                 <section aria-labelledby="marriage-prayer-title" className="mx-auto mt-20 max-w-2xl border-t border-moss/20 pt-16 text-center md:mt-28 md:pt-20">
