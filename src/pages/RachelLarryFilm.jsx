@@ -75,7 +75,7 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
                             controls
                             playsInline
                             preload="none"
-                            poster="/assets/rachel-larry/engagement-reel-poster.jpg"
+                            poster="/assets/rachel-larry/reel-cover.png"
                             aria-label="Rachel and Larry's engagement reel"
                         >
                             <source src="/assets/rachel-larry/engagement-reel-1080p.mp4" type="video/mp4" />
