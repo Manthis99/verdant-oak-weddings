@@ -13,7 +13,7 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
             <div className="relative z-10 mx-auto max-w-6xl">
                 <header className="mb-12 text-center md:mb-16">
                     <p className="mb-6 font-data text-xs uppercase tracking-[0.25em] text-moss">
-                        Your wedding film
+                        Your wedding films
                     </p>
                     <h1 className="font-drama text-6xl italic leading-tight tracking-tight sm:text-7xl md:text-9xl">
                         Rachel <span className="text-moss">&amp;</span> Larry
@@ -41,6 +41,28 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
                             </p>
                         </div>
                     )}
+                </section>
+
+                <section aria-labelledby="ceremony-title" className="mt-12 md:mt-16">
+                    <h2 id="ceremony-title" className="mb-6 text-center font-drama text-3xl italic text-charcoal md:text-4xl">
+                        Full Wedding Ceremony
+                    </h2>
+                    <div className="relative aspect-video overflow-hidden rounded-[2rem] border border-charcoal/10 bg-charcoal shadow-2xl">
+                        <iframe
+                            className="h-full w-full border-0"
+                            src="https://www.youtube.com/embed/reIZ-OGzVxQ?rel=0"
+                            title="Rachel & Larry — Full Wedding Ceremony"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        />
+                    </div>
+                    <p className="mt-5 text-center font-body text-sm text-moss">
+                        <a href="https://youtu.be/reIZ-OGzVxQ" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-charcoal">
+                            Watch the ceremony on YouTube
+                        </a>
+                    </p>
                 </section>
 
                 <section aria-labelledby="marriage-prayer-title" className="mx-auto mt-20 max-w-2xl border-t border-moss/20 pt-16 text-center md:mt-28 md:pt-20">
