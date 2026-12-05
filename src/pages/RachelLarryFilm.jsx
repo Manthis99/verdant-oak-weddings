@@ -78,19 +78,19 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
                             poster="/assets/rachel-larry/engagement-reel-poster.jpg"
                             aria-label="Rachel and Larry's engagement reel"
                         >
-                            <source src="/assets/rachel-larry/engagement-reel.mp4" type="video/mp4" />
-                            <a href="/assets/rachel-larry/engagement-reel.mp4">Download the engagement reel</a>
+                            <source src="/assets/rachel-larry/engagement-reel-1080p.mp4" type="video/mp4" />
+                            <a href="/assets/rachel-larry/engagement-reel-1080p.mp4">Download the engagement reel</a>
                         </video>
                     </div>
                     <a
-                        href="/assets/rachel-larry/engagement-reel.mp4"
-                        download="Rachel-and-Larry-Engagement-Reel.mp4"
+                        href="/assets/rachel-larry/engagement-reel-1080p.mp4"
+                        download="Rachel-and-Larry-Engagement-Reel-1080p.mp4"
                         className="mt-7 inline-flex items-center gap-3 rounded-full bg-moss px-7 py-3.5 font-body text-sm text-cream transition-colors hover:bg-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-moss"
                     >
                         <Download className="h-4 w-4" aria-hidden="true" />
                         Download reel
                     </a>
-                    <p className="mt-3 font-body text-xs text-moss">MP4 · 720p · 3.3 MB</p>
+                    <p className="mt-3 font-body text-xs text-moss">MP4 · 1080p · 16.8 MB</p>
                 </section>
 
                 <section aria-labelledby="marriage-prayer-title" className="mx-auto mt-20 max-w-2xl border-t border-moss/20 pt-16 text-center md:mt-28 md:pt-20">
