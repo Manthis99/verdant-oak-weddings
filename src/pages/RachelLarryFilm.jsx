@@ -1,6 +1,15 @@
 import React from 'react';
 import { Download, Film } from 'lucide-react';
 
+const receptionFilms = [
+    { id: 'mcdOEbmoIig', title: 'Larry & Mom' },
+    { id: 'XUAGqXGYvIo', title: 'Rachael & Mom' },
+    { id: 'g77L264oxes', title: 'Rachael & Dad' },
+    { id: 'aJb8pX5pzX4', title: 'Rachael & Larry — First Dance' },
+    { id: 'tHe5B3qz_oY', title: 'Longest Married Couple Dance' },
+    { id: 'g5mItHIohf4', title: 'Wedding Speeches' },
+];
+
 // Supply the actual YouTube ID after upload; never use a sample video as a fallback.
 const RachelLarryFilm = ({ youtubeVideoId = null }) => {
     const hasVideo = typeof youtubeVideoId === 'string' && /^[A-Za-z0-9_-]{11}$/.test(youtubeVideoId);
@@ -63,6 +72,37 @@ const RachelLarryFilm = ({ youtubeVideoId = null }) => {
                             Watch the ceremony on YouTube
                         </a>
                     </p>
+                </section>
+
+                <section aria-labelledby="reception-title" className="mt-16 md:mt-20">
+                    <h2 id="reception-title" className="mb-10 text-center font-drama text-4xl italic text-charcoal md:text-5xl">
+                        Dances &amp; speeches
+                    </h2>
+                    <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 md:gap-y-16">
+                        {receptionFilms.map(({ id, title }) => (
+                            <article key={id} aria-labelledby={`film-${id}-title`}>
+                                <h3 id={`film-${id}-title`} className="mb-5 flex min-h-16 items-center justify-center text-center font-drama text-2xl italic leading-snug text-charcoal md:text-3xl">
+                                    {title}
+                                </h3>
+                                <div className="relative aspect-video overflow-hidden rounded-[2rem] border border-charcoal/10 bg-charcoal shadow-xl">
+                                    <iframe
+                                        className="h-full w-full border-0"
+                                        src={`https://www.youtube.com/embed/${id}?rel=0`}
+                                        title={title}
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerPolicy="strict-origin-when-cross-origin"
+                                        allowFullScreen
+                                    />
+                                </div>
+                                <p className="mt-5 text-center font-body text-sm text-moss">
+                                    <a href={`https://youtu.be/${id}`} target="_blank" rel="noopener noreferrer" aria-label={`Watch ${title} on YouTube`} className="underline underline-offset-4 hover:text-charcoal">
+                                        Watch on YouTube
+                                    </a>
+                                </p>
+                            </article>
+                        ))}
+                    </div>
                 </section>
 
                 <section aria-labelledby="reel-title" className="mt-16 text-center md:mt-20">
